@@ -29,11 +29,15 @@
 
  <div align="center">
 
-<h2 dir="rtl" align="center">لا شيء مستحيل عندما يكون الله بجانبك</h2>
+<h2 dir="rtl">﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ﴾</h2>
 
-<p align="center">
-  <em>Nothing is impossible when Allah is by your side.</em>
-</p>
+<h3 dir="rtl">لا شيء مستحيل عندما يكون الله بجانبك</h3>
+
+<p><i>Nothing is impossible when Allah is by your side.</i></p>
+
+<br>
+
+<sub>FAITH • PATIENCE • PERSEVERANCE</sub>
 
 </div>
 
