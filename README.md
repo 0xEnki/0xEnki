@@ -29,9 +29,11 @@
 
 <div align="center">
 
-<h2 dir="rtl">لا شَـيء مـَسـتـحِيـل عـنـَدمـا يَـكـون الله بـَجـانـبـّك</h2>
-
-<p><i>𝒘𝒊𝒕𝒉 𝒂𝒍𝒍𝒂𝒉 𝒃𝒚 𝒚𝒐𝒖𝒓 𝒔𝒊𝒅𝒆 𝒏𝒐𝒕𝒉𝒊𝒏𝒈 𝒊𝒔 𝒊𝒎𝒑𝒐𝒔𝒔𝒊𝒃𝒍𝒆.</i></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dummyimage.com/800x160/0d1117/e6edf3&text=+">
+  <source media="(prefers-color-scheme: light)" srcset="https://dummyimage.com/800x160/f6f8fa/1f2328&text=+">
+  <img alt="لا شيء مستحيل عندما يكون الله بجانبك" src="https://dummyimage.com/800x160/f6f8fa/1f2328&text=+" width="100%">
+</picture>
 
 </div>
 
