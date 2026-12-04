@@ -29,11 +29,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://dummyimage.com/800x160/0d1117/e6edf3&text=+">
-  <source media="(prefers-color-scheme: light)" srcset="https://dummyimage.com/800x160/f6f8fa/1f2328&text=+">
-  <img alt="لا شيء مستحيل عندما يكون الله بجانبك" src="https://dummyimage.com/800x160/f6f8fa/1f2328&text=+" width="100%">
-</picture>
+<img src="./assets/banner-quote.svg" alt="لا شيء مستحيل عندما يكون الله بجانبك" width="100%">
 
 </div>
 
