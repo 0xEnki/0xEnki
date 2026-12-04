@@ -3,6 +3,10 @@
 <!--  Place this file and all the .svg files in the root of the 0xEnki/0xEnki repository -->
 <!-- ========================================================= -->
 
+<h2 align="center" dir="rtl">«افهم النظام قبل أن تعدّله، ثم ابنِ ما لم يُبنَ بعد.»</h2>
+
+<p align="center"><i>Understand the system before you change it, then build what hasn't been built yet.</i></p>
+
 <p align="center">
   <img src="hero.svg" alt="Enki, @0xEnki. A stepped ziggurat drawn as a network protocol stack, with data flowing like water beneath it." width="100%"/>
 </p>
@@ -16,24 +20,6 @@
   <a href="#sonic">Sonic hub</a> &nbsp;/&nbsp;
   <a href="#connect">Connect</a>
 </p>
-
----
-
-<div align="center">
-
-<h2 dir="rtl">﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ﴾</h2>
-
-<h3 dir="rtl">لا شيء مستحيل عندما يكون الله بجانبك</h3>
-
-<p><i>Nothing is impossible when Allah is by your side.</i></p>
-
-<br>
-
-<sub>FAITH • PATIENCE • PERSEVERANCE</sub>
-
-</div>
-
----
 
 <br>
 
@@ -260,3 +246,18 @@ Work that exists on my machine but has not been pushed to GitHub. It is kept apa
   <sub>ENGINEER SYSTEMS · EXPLORE SECURITY · BUILD WITH PURPOSE</sub>
 </p>
 
+---
+
+<div align="center">
+
+<h2 dir="rtl">﴿ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ﴾</h2>
+
+<h3 dir="rtl">لا شيء مستحيل عندما يكون الله بجانبك</h3>
+
+<p><i>Nothing is impossible when Allah is by your side.</i></p>
+
+<br>
+
+<sub>FAITH • PATIENCE • PERSEVERANCE</sub>
+
+</div>
