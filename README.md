@@ -101,7 +101,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,bash,php,ruby,go,ty,c#,html,css,js,docker,linux,arch,debian,git,github,arduino,raspberry Pi,vim&perline=9&theme=dark" alt="Skill icons" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,bash,php,ruby,go,ts,cs,html,css,js,docker,linux,arch,debian,git,github,arduino,raspberrypi,vim&perline=9&theme=dark" alt="Skill icons" />
 
 <br/><br/>
 
@@ -110,6 +110,7 @@
 <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
 <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
 
 </div>
