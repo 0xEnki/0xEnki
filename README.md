@@ -25,35 +25,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
 
-## 🎧 Audio / Ambient Synth Hub
-
-<div align="center">
-
-```text
-╭──────────────────────────────────────────────────────╮
-│  ▶  PRESS PLAY ON THE PLAYER BELOW  ·  🔊 SOUND ON   │
-│  ▂▃▅▇█▇▅▃▂▁▂▃▅▇█▇▅▃▂▁▂▃▅▇█▇▅▃▂▁   ambient · synth     │
-╰──────────────────────────────────────────────────────╯
-```
-
-</div>
-
-<!-- Paste your GitHub user-attachments link on its own line below (no spaces, no tags around it). -->
-https://github.com/user-attachments/assets/YOUR_VIDEO_ID
-
-<div align="center">
-
-<sub>🔊 GitHub blocks auto-playing audio. Hit ▶ on the player above to start the soundtrack.</sub>
-
-<br/>
-
-[![SoundCloud](https://img.shields.io/badge/▶_SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)](https://soundcloud.com/YOUR_TRACK)
-[![Spotify](https://img.shields.io/badge/▶_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/track/YOUR_TRACK_ID)
-[![YouTube](https://img.shields.io/badge/▶_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/watch?v=YOUR_VIDEO_ID)
-
-</div>
-
-<!-- Delete the platform buttons you don't use. -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
 
@@ -130,7 +101,7 @@ https://github.com/user-attachments/assets/YOUR_VIDEO_ID
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,bash,php,ruby,html,css,js,docker,linux,arch,debian,git,github,arduino,vim&perline=9&theme=dark" alt="Skill icons" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,bash,php,ruby,go,ty,c#,html,css,js,docker,linux,arch,debian,git,github,arduino,raspberry Pi,vim&perline=9&theme=dark" alt="Skill icons" />
 
 <br/><br/>
 
