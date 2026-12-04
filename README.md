@@ -25,8 +25,20 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
+
+<div align="center">
+
+<h3 dir="rtl">لا شَـيء مـَسـتـحِيـل عـنـَدمـا يَـكـون الله بـَجـانـبـّك</h3>
+
+<p><i>𝒘𝒊𝒕𝒉 𝒂𝒍𝒍𝒂𝒉 𝒃𝒚 𝒚𝒐𝒖𝒓 𝒔𝒊𝒅𝒆 𝒏𝒐𝒕𝒉𝒊𝒏𝒈 𝒊𝒔 𝒊𝒎𝒑𝒐𝒔𝒔𝒊𝒃𝒍𝒆.</i></p>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
+
 
 ## ⚡ whoami
 
