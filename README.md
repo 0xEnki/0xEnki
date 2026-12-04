@@ -27,9 +27,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
 
-<div align="center">
+ <div align="center">
 
-<img src="./assets/banner-quote.svg" alt="لا شيء مستحيل عندما يكون الله بجانبك" width="100%">
+<h2 dir="rtl" align="center">لا شيء مستحيل عندما يكون الله بجانبك</h2>
+
+<p align="center">
+  <em>Nothing is impossible when Allah is by your side.</em>
+</p>
 
 </div>
 
