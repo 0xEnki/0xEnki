@@ -19,9 +19,41 @@
 
 <br/>
 
-**[`whoami`](#-whoami) · [`stack`](#-stack) · [`featured`](#-featured) · [`audio`](#-audio--ambient-synth-hub) · [`repos`](#-repository-index) · [`local`](#-local--in-progress) · [`metrics`](#-metrics) · [`connect`](#-connect)**
+**[`audio`](#-audio--ambient-synth-hub) · [`whoami`](#-whoami) · [`stack`](#-stack) · [`featured`](#-featured) · [`repos`](#-repository-index) · [`local`](#-local--in-progress) · [`metrics`](#-metrics) · [`connect`](#-connect)**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
+
+## 🎧 Audio / Ambient Synth Hub
+
+<div align="center">
+
+```text
+╭──────────────────────────────────────────────────────╮
+│  ▶  PRESS PLAY ON THE PLAYER BELOW  ·  🔊 SOUND ON   │
+│  ▂▃▅▇█▇▅▃▂▁▂▃▅▇█▇▅▃▂▁▂▃▅▇█▇▅▃▂▁   ambient · synth     │
+╰──────────────────────────────────────────────────────╯
+```
+
+</div>
+
+<!-- Paste your GitHub user-attachments link on its own line below (no spaces, no tags around it). -->
+https://github.com/user-attachments/assets/YOUR_VIDEO_ID
+
+<div align="center">
+
+<sub>🔊 GitHub blocks auto-playing audio. Hit ▶ on the player above to start the soundtrack.</sub>
+
+<br/>
+
+[![SoundCloud](https://img.shields.io/badge/▶_SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)](https://soundcloud.com/YOUR_TRACK)
+[![Spotify](https://img.shields.io/badge/▶_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/track/YOUR_TRACK_ID)
+[![YouTube](https://img.shields.io/badge/▶_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/watch?v=YOUR_VIDEO_ID)
+
+</div>
+
+<!-- Delete the platform buttons you don't use. -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
 
@@ -153,34 +185,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
 
-## 🎧 Audio / Ambient Synth Hub
-
-<div align="center">
-
-```text
-╭──────────────────────────────────────────────────────╮
-│  ▶  NOW PLAYING   :: [Add track title — Artist]      │
-│  ▂▃▅▇█▇▅▃▂▁▂▃▅▇█▇▅▃▂▁▂▃▅▇█▇▅▃▂▁   ambient · synth     │
-╰──────────────────────────────────────────────────────╯
-```
-
-[![SoundCloud](https://img.shields.io/badge/▶_SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white)](https://soundcloud.com/YOUR_TRACK)
-[![Spotify](https://img.shields.io/badge/▶_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/track/YOUR_TRACK_ID)
-[![YouTube](https://img.shields.io/badge/▶_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/watch?v=YOUR_VIDEO_ID)
-
-<sub>🔊 GitHub blocks auto-playing audio, so hit a button above to launch the soundtrack in a new tab.</sub>
-
-</div>
-
-<!--
-  HOW TO PLUG IN YOUR TRACK
-  1. Replace YOUR_TRACK / YOUR_TRACK_ID / YOUR_VIDEO_ID in the three links above.
-  2. Delete the buttons for platforms you don't use.
-  3. Update the "NOW PLAYING" line with your track title.
--->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
-
 ## 📚 Repository Index
 
 <div align="center">
@@ -280,13 +284,6 @@ nothing pushed yet — shipping soon.
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xEnki&bg_color=0d1117&color=00FF66&line=00FF66&point_color=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
 
 </div>
-
-<!--
-  OPTIONAL: contribution snake (needs the GitHub Action from the setup tips).
-  <div align="center">
-    <img src="https://raw.githubusercontent.com/0xEnki/0xEnki/output/github-snake-dark.svg" alt="Contribution snake" />
-  </div>
--->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,12&height=2&section=header" width="100%" alt="" />
 
